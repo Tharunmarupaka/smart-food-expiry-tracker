@@ -1,0 +1,9 @@
+django>=4.2
+pytesseract
+pillow
+groq
+scikit-learn
+numpy
+pandas
+apscheduler
+python-dotenv
